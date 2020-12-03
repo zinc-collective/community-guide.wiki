@@ -1,4 +1,0 @@
-Organization
-People
-Projects
-Money
