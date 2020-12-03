@@ -1,23 +1,23 @@
-# In Active Development
-## Convene
+## In Active Development
+### Convene
 Convene creates human connection through safe, accessible and reliable video conferencing.
 
-## Compensated
+### Compensated
 Compensated makes it easy for product and service developers to accept money from whichever payment processor they prefer with a low implementation or switching costs.
 
-## We Got Your Back Today
+### We Got Your Back Today
 We Got Your Back Today is a self-or-professionally hostable support inbox for indie developers, hobbyists, and systems administrators.
 
-## Catalog Choice
+### Catalog Choice
 Catalog Choice helps people reduce their environmental footprint by opting out of catalog mailings. We spend two to three days a month updating Catalog Choice for The Story of Stuff project.
 
-# In Passive Maintenance
-## MomentPark
+## In Passive Maintenance
+### MomentPark
 MomentPark is a suite of digital photography and videography apps for iOS. It currently needs contributors to help update the applications to better support iOS 13.
 
 
 
-# Project Guidelines
+## Project Guidelines
 What?
 We've learned by doing that there are some things that make new projects flow more smoothly. This is a living document that will change over time, and was last updated on May 5th, 2020.
 
