@@ -1,6 +1,8 @@
+## Contents
   * [Financial Overview for Zinc Collective, LLC](./Financial-Overview-for-Zinc-Collective,-LLC)
   * [Member Meeting Notes](./Member-Meeting-Notes)
   * [Projects](./Projects)
+    * [Example subpage that doesn't exist](/Bogus-Page)
   * [Zinc's Code of Conduct](./Zinc's-Code-of-Conduct)
 
 
