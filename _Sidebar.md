@@ -1,4 +1,5 @@
   * [Financial Overview for Zinc Collective, LLC](./Financial-Overview-for-Zinc-Collective,-LLC)
+** submenu
   * [Member Meeting Notes](./Member-Meeting-Notes)
   * [Projects](./Projects)
   * [Zinc's Code of Conduct](./Zinc's-Code-of-Conduct)
