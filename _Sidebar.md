@@ -10,6 +10,7 @@
   * [People & Groups](./People-&-Groups)
     * [How to Join or Support Zinc](./How-to-Join-or-Support-Zinc)
   * Reference & Resources
+    * [History](./History)
     * [Operations Tools](./Operations-Tools)
   * Money
     * [Financial Overview](./Financial-Overview)
