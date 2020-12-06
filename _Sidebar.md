@@ -8,9 +8,11 @@
     * [Operations Work](./Operations-Work)
     * [Convene](./Convene)
   * [People & Groups](./People-&-Groups)
-    * [How to Join or Support Zinc](./How-to-Join-or-Support-Zinc)
   * Reference & Resources
     * [History](./History)
+    * [Roles in the Zinc Community](./How-to-Join-or-Support-Zinc)
+    * [Become a Contributor](./Become-a-Contributor)
+    * [Become a Maintainer](./Become-a-Maintainer)
     * [Operations Tools](./Operations-Tools)
   * Money
     * [Financial Overview](./Financial-Overview)
