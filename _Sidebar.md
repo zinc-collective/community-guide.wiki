@@ -2,8 +2,8 @@
   * Operational Documents & Agreements
     * [Zinc's Code of Conduct](./Zinc's-Code-of-Conduct)
   * [Products](./Products)
+    * [Product Guidelines](./Product-Guidelines)
     * [Convene](./Convene)
-    * [Example subpage that doesn't exist](/Bogus-Page)
   * People & Groups
     * [Member Meeting Notes](./Member-Meeting-Notes)
   * Reference & Resources
