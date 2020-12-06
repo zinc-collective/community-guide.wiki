@@ -10,7 +10,7 @@
   * [People & Groups](./People-&-Groups)
   * Reference & Resources
     * [History](./History)
-    * [Roles in the Zinc Community](./How-to-Join-or-Support-Zinc)
+    * [Roles in the Zinc Community](./Roles-in-the-Zinc-Community)
     * [Become a Contributor](./Become-a-Contributor)
     * [Become a Maintainer](./Become-a-Maintainer)
     * [Operations Tools](./Operations-Tools)
