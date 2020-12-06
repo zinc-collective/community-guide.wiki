@@ -6,7 +6,8 @@
   * [Products & Projects](./Products-&-Projects)
     * [Project Guidelines](./Project-Guidelines)
     * [Convene](./Convene)
-  * People & Groups
+  * [People & Groups](./People-&-Groups)
+    * [How to Join or Support Zinc](./How-to-Join-or-Support-Zinc)
   * Reference & Resources
   * Money
     * [Financial Overview](./Financial-Overview)
