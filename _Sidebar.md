@@ -2,14 +2,14 @@
   * Operational Documents & Agreements
     * [Operating Agreement](./Operating-Agreement)
     * [Code of Conduct](./Code-of-Conduct)
+    * [Member Meeting Notes](./Member-Meeting-Notes)
   * [Products & Projects](./Products-&-Projects)
     * [Project Guidelines](./Project-Guidelines)
     * [Convene](./Convene)
   * People & Groups
-    * [Member Meeting Notes](./Member-Meeting-Notes)
   * Reference & Resources
   * Money
-    * [Financial Overview for Zinc Collective, LLC](./Financial-Overview-for-Zinc-Collective,-LLC)
+    * [Financial Overview](./Financial-Overview)
 
 
 
