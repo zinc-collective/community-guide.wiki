@@ -1,7 +1,7 @@
 ## Contents
   * Operational Documents & Agreements
     * [Zinc's Code of Conduct](./Zinc's-Code-of-Conduct)
-  * [Products & Projects](./Products)
+  * [Products & Projects](./Products-&-Projects)
     * [Project Guidelines](./Project-Guidelines)
     * [Convene](./Convene)
   * People & Groups
