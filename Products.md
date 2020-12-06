@@ -1,7 +1,5 @@
-## [Project Guidelines](./Project-Guidelines)
-
-## Current Products
-### Convene
+## Product Overview
+### [Convene](.Convene)
 Safe, accessible and reliable video conferencing and adjacent virtual workspace features
 
 ### MomentPark
