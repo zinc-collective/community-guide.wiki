@@ -1,5 +1,5 @@
 ## Contents
-  * Operational Documents & Agreements
+  * Operational Documents
     * [Operating Agreement](./Operating-Agreement)
     * [Code of Conduct](./Code-of-Conduct)
     * [Member Meeting Notes](./Member-Meeting-Notes)
