@@ -1,30 +1,14 @@
-## In Active Development
+## Project Guidelines
+
+## Current Products
 ### Convene
-Convene creates human connection through safe, accessible and reliable video conferencing.
+Safe, accessible and reliable video conferencing and adjacent virtual workspace features
+
+### MomentPark
+A suite of digital photography and videography apps for iOS
 
 ### Compensated
-Compensated makes it easy for product and service developers to accept money from whichever payment processor they prefer with a low implementation or switching costs.
+A technical layer that makes it easy for product and service developers to accept money from whichever payment processor they prefer with low implementation or switching costs
 
 ### We Got Your Back Today
-We Got Your Back Today is a self-or-professionally hostable support inbox for indie developers, hobbyists, and systems administrators.
-
-### Catalog Choice
-Catalog Choice helps people reduce their environmental footprint by opting out of catalog mailings. We spend two to three days a month updating Catalog Choice for The Story of Stuff project.
-
-## In Passive Maintenance
-### MomentPark
-MomentPark is a suite of digital photography and videography apps for iOS. It currently needs contributors to help update the applications to better support iOS 13.
-
-
-
-## Project Guidelines
-What?
-We've learned by doing that there are some things that make new projects flow more smoothly. This is a living document that will change over time, and was last updated on May 5th, 2020.
-
-Recommendations
-Agree on project priorities at the start.
-Examples: The goal of Project A is to become profitable. The goal of Project B is to learn about SEO. Actions should align with goals.
-Develop one workflow for the project for everyone to stick to.
-Stick to either small steps with easier hand-offs or large steps with fewer hand-offs.
-Name one person as the official project manager.
-Have regular check-ins involving all stakeholders. (e.g. clients too if applicable)
+A self-or-professionally hostable support inbox for indie developers, hobbyists, and systems administrators
