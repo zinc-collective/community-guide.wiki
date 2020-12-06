@@ -1,14 +1,13 @@
 ## Contents
   * Operational Documents & Agreements
     * [Zinc's Code of Conduct](./Zinc's-Code-of-Conduct)
-  * Products
+  * [Products](./Products)
+    * [Example subpage that doesn't exist](/Bogus-Page)
   * People & Groups
     * [Member Meeting Notes](./Member-Meeting-Notes)
   * Reference & Resources
   * Money
     * [Financial Overview for Zinc Collective, LLC](./Financial-Overview-for-Zinc-Collective,-LLC)
-  * [Projects](./Projects)
-    * [Example subpage that doesn't exist](/Bogus-Page)
 
 
 
