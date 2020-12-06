@@ -9,10 +9,9 @@ Product Website:
 Code Repository:
 
 **Current Maintainers**
-Zee, Tom, Colombene, Ana
+Zee, Tom, Colombene, Ana, Vivek
 
-**More Contributors & Maintainers**
-Vivek, Maxwell, Melissa
+**More Contributors & Maintainers** Maxwell, Melissa
 
 **Meetings**
 Group Status: Thursdays 3:30-4:00p PT
