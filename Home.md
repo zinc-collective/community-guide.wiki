@@ -1,1 +1,0 @@
-Welcome to the Zinc Community Guide! 👋 
