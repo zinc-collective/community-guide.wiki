@@ -1,3 +1,4 @@
+Includes tools, subscriptions and platforms.
 Zinc currently uses the following tools in the following ways...
 
 GitHub
