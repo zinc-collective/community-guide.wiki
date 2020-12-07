@@ -4,7 +4,6 @@
     * [Code of Conduct](./Code-of-Conduct)
     * [Member Meeting Notes](./Member-Meeting-Notes)
   * [Projects](./Projects)
-    * [Project Guidelines](./Project-Guidelines)
     * [Operations Work](./Operations-Work)
     * [Convene](./Convene)
   * [People & Groups](./People-&-Groups)
@@ -14,6 +13,8 @@
     * [Become a Contributor](./Become-a-Contributor)
     * [Become a Maintainer](./Become-a-Maintainer)
     * [Operations Tools](./Operations-Tools)
+    * [Process Learnings](./Project-Guidelines)
+    * [More](./More)
   * Money
     * [Financial Overview](./Financial-Overview)
     * [Compensation & Patronage](./Compensation-&-Patronage)
